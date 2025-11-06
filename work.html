@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Work - Hussain Fareed</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="fixed top-0 left-0 right-0 z-50">
+         <div class="container mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="index.html" class="text-2xl font-bold tracking-wider text-accent">HF</a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="work.html" class="nav-link active">Work</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            <button id="menu-btn" class="md:hidden z-50">
+                <svg class="w-8 h-8 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+    </header>
+
+     <div id="mobile-menu" class="mobile-menu">
+        <nav class="flex flex-col items-center justify-center h-full space-y-8 text-center">
+            <a href="index.html" class="text-3xl font-bold">Home</a>
+            <a href="work.html" class="text-3xl font-bold">Work</a>
+            <a href="about.html" class="text-3xl font-bold">About</a>
+            <a href="contact.html" class="text-3xl font-bold">Contact</a>
+        </nav>
+    </div>
+
+    <main class="pt-32 pb-20">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 fade-in">
+                <h1 class="text-5xl md:text-7xl font-bold">My Portfolio</h1>
+                <p class="text-secondary-text text-lg mt-2">A selection of projects that showcase my skills.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+                <div class="video-card fade-in" style="transition-delay: 100ms;">
+                     <div class="video-overlay"><svg class="play-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></div>
+                    <video class="hover-video" loop playsinline src="videos/reel1.mp4"></video>
+                </div>
+                <div class="video-card fade-in" style="transition-delay: 200ms;">
+                    <div class="video-overlay"><svg class="play-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></div>
+                    <video class="hover-video" loop playsinline src="videos/reel2.mp4"></video>
+                </div>
+                <div class="video-card fade-in" style="transition-delay: 300ms;">
+                    <div class="video-overlay"><svg class="play-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></div>
+                    <video class="hover-video" loop playsinline src="videos/reel3.mp4"></video>
+                </div>
+                <div class="video-card fade-in" style="transition-delay: 400ms;">
+                    <div class="video-overlay"><svg class="play-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></div>
+                    <video class="hover-video" loop playsinline src="videos/reel4.mp4"></video>
+                </div>
+                 <div class="video-card fade-in" style="transition-delay: 500ms;">
+                    <div class="video-overlay"><svg class="play-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></div>
+                    <video class="hover-video" loop playsinline src="videos/reel5.mp4"></video>
+                </div>
+                <!-- You can add even more videos here for your main work page -->
+            </div>
+        </div>
+    </main>
+
+    <footer class="py-8">
+        <div class="container mx-auto px-6 text-center text-secondary-text">
+            <p>&copy; 2025 Hussain Fareed. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>

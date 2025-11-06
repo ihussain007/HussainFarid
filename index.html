@@ -1,0 +1,126 @@
+ <!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hussain Fareed - Video Editor & Motion Graphics</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="fixed top-0 left-0 right-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="index.html" class="text-2xl font-bold tracking-wider text-accent">Hussain Fareed</a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="work.html" class="nav-link">Work</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            <button id="menu-btn" class="md:hidden z-50">
+                <svg class="w-8 h-8 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <div id="mobile-menu" class="mobile-menu">
+        <nav class="flex flex-col items-center justify-center h-full space-y-8 text-center">
+            <a href="index.html" class="text-3xl font-bold">Home</a>
+            <a href="work.html" class="text-3xl font-bold">Work</a>
+            <a href="about.html" class="text-3xl font-bold">About</a>
+            <a href="contact.html" class="text-3xl font-bold">Contact</a>
+        </nav>
+    </div>
+
+    <main>
+        <section id="home" class="min-h-screen flex items-center pt-32 pb-16 md:pt-0 md:pb-0">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col md:flex-row items-center justify-between gap-12">
+                    <div class="md:w-1/3 w-full fade-in">
+                        <div class="p-2 bg-white rounded-full shadow-2xl max-w-[350px] mx-auto">
+                            <img src="hussain.jpg" alt="Portrait of Hussain Fareed" class="rounded-full">
+                        </div>
+                    </div>
+                    <div class="md:w-2/3 w-full text-center md:text-left fade-in" style="transition-delay: 150ms;">
+                        <span class="text-accent-blue-light font-semibold text-lg">Hussain Fareed</span>
+                        <h1 class="text-5xl md:text-7xl font-bold my-3 leading-tight">Video Editing &<br><span class="text-accent">Motion Graphics</span></h1>
+                        <p class="text-secondary-text text-lg leading-relaxed max-w-2xl">
+                            With 4+ years of experience, I transform concepts into captivating content. As the founder of a content agency, I specialize in delivering high-impact edits that drive engagement and tell unforgettable stories.
+                        </p>
+                        <a href="contact.html" class="cta-button mt-8 inline-block py-4 px-10 text-lg">
+                            Let's Work Together
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="expertise" class="py-20 md:py-28">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16 fade-in">
+                    <h2 class="text-4xl md:text-5xl font-bold">My Services</h2>
+                    <p class="text-secondary-text text-lg mt-2">Delivering excellence from start to finish.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="card text-center fade-in" style="transition-delay: 100ms;">
+                        <h3 class="text-xl font-bold mb-2">Motion Graphics</h3>
+                        <p class="text-secondary-text">Dynamic animations that grab attention and explain complex ideas beautifully.</p>
+                    </div>
+                    <div class="card text-center fade-in" style="transition-delay: 200ms;">
+                        <h3 class="text-xl font-bold mb-2">Short & Long Form Editing</h3>
+                        <p class="text-secondary-text">Expertly crafted edits for viral social media clips and in-depth YouTube content.</p>
+                    </div>
+                    <div class="card text-center fade-in" style="transition-delay: 300ms;">
+                        <h3 class="text-xl font-bold mb-2">Pro Software Mastery</h3>
+                        <p class="text-secondary-text">Full proficiency in CapCut Pro (PC) and DaVinci Resolve for a polished, professional final product.</p>
+                    </div>
+                    <div class="card text-center fade-in" style="transition-delay: 400ms;">
+                        <h3 class="text-xl font-bold mb-2">Sound Design</h3>
+                        <p class="text-secondary-text">Crisp, immersive audio that elevates the visual story and captivates your audience.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="recent-work" class="py-20 md:py-28">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16 fade-in">
+                    <h2 class="text-4xl md:text-5xl font-bold">Recent Edits</h2>
+                    <p class="text-secondary-text text-lg mt-2">Hover to play. Sound on.</p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+                    <div class="video-card fade-in" style="transition-delay: 100ms;">
+                         <div class="video-overlay"><svg class="play-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></div>
+                        <video class="hover-video" loop playsinline src="videos/reel1.mp4"></video>
+                    </div>
+                    <div class="video-card fade-in" style="transition-delay: 200ms;">
+                        <div class="video-overlay"><svg class="play-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></div>
+                        <video class="hover-video" loop playsinline src="videos/reel2.mp4"></video>
+                    </div>
+                    <div class="video-card fade-in" style="transition-delay: 300ms;">
+                        <div class="video-overlay"><svg class="play-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></div>
+                        <video class="hover-video" loop playsinline src="videos/reel3.mp4"></video>
+                    </div>
+                    <div class="video-card fade-in" style="transition-delay: 400ms;">
+                        <div class="video-overlay"><svg class="play-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></div>
+                        <video class="hover-video" loop playsinline src="videos/reel4.mp4"></video>
+                    </div>
+                </div>
+                   <div class="text-center mt-12 fade-in">
+                    <a href="work.html" class="cta-button py-3 px-8 text-lg">View All Work</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-8">
+        <div class="container mx-auto px-6 text-center text-secondary-text">
+            <p>&copy; 2025 Hussain Fareed. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>
+

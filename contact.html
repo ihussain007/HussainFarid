@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Hussain Fareed</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="fixed top-0 left-0 right-0 z-50">
+         <div class="container mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="index.html" class="text-2xl font-bold tracking-wider text-accent">HF</a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="work.html" class="nav-link">Work</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </nav>
+            <button id="menu-btn" class="md:hidden z-50">
+                <svg class="w-8 h-8 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+    </header>
+
+     <div id="mobile-menu" class="mobile-menu">
+        <nav class="flex flex-col items-center justify-center h-full space-y-8 text-center">
+            <a href="index.html" class="text-3xl font-bold">Home</a>
+            <a href="work.html" class="text-3xl font-bold">Work</a>
+            <a href="about.html" class="text-3xl font-bold">About</a>
+            <a href="contact.html" class="text-3xl font-bold">Contact</a>
+        </nav>
+    </div>
+
+    <main class="min-h-screen flex items-center justify-center pt-32 pb-20">
+        <div class="container mx-auto px-6 text-center">
+            <div class="max-w-3xl mx-auto">
+                <div class="fade-in">
+                    <span class="text-accent-blue-light font-semibold">Have a project in mind?</span>
+                    <h1 class="text-5xl md:text-7xl font-bold my-3 leading-tight">Let's Create Something Memorable.</h1>
+                    <p class="text-secondary-text text-xl mt-6 leading-relaxed">
+                        I'm currently available for freelance projects and collaborations. If you're looking for a dedicated editor who can bring your vision to life, I'd love to hear from you.
+                    </p>
+                    <!-- === THIS IS THE MODIFIED BUTTON === -->
+                    <a href="https://www.linkedin.com/in/hussain-fareed-5906a02a2/" target="_blank" rel="noopener noreferrer" class="cta-button mt-10 inline-block py-4 px-12 text-xl">
+                        LinkedIn @ Hussain Fareed
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="py-8">
+        <div class="container mx-auto px-6 text-center text-secondary-text">
+            <p>&copy; 2025 Hussain Fareed. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>
+

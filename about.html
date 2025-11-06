@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Hussain Fareed</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="fixed top-0 left-0 right-0 z-50">
+         <div class="container mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="index.html" class="text-2xl font-bold tracking-wider text-accent">HF</a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="work.html" class="nav-link">Work</a>
+                <a href="about.html" class="nav-link active">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            <button id="menu-btn" class="md:hidden z-50">
+                <svg class="w-8 h-8 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+    </header>
+
+     <div id="mobile-menu" class="mobile-menu">
+        <nav class="flex flex-col items-center justify-center h-full space-y-8 text-center">
+            <a href="index.html" class="text-3xl font-bold">Home</a>
+            <a href="work.html" class="text-3xl font-bold">Work</a>
+            <a href="about.html" class="text-3xl font-bold">About</a>
+            <a href="contact.html" class="text-3xl font-bold">Contact</a>
+        </nav>
+    </div>
+
+    <main class="min-h-screen flex items-center justify-center pt-32 pb-20">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-12 md:gap-20">
+                <div class="md:w-1/3 w-full fade-in">
+                    <img src="H.jpg" alt="Portrait of Hussain Fareed" class="rounded-lg shadow-2xl w-full">
+                </div>
+                <div class="md:w-2/3 w-full fade-in" style="transition-delay: 150ms;">
+                    <h1 class="text-5xl md:text-7xl font-bold leading-tight">A Passion for Story, <br>Precision in Every Frame.</h1>
+                    <p class="text-secondary-text text-lg mt-6 leading-relaxed">
+                        Hi, I'm Hussain Fareed. For over four years, I've dedicated myself to the craft of video editing. What started as a passion has grown into a full-fledged content agency where I help brands and creators turn their raw footage into cinematic experiences. 
+                    </p>
+                    <p class="text-secondary-text text-lg mt-4 leading-relaxed">
+                        My expertise lies in seeing the big picture while perfecting the tiny details. Whether it's a fast-paced social media reel or an in-depth documentary, I bring a high level of technical skill in DaVinci Resolve and CapCut Pro, combined with a deep understanding of narrative, pacing, and sound design. My goal is simple: to make your content unforgettable.
+                    </p>
+                    <a href="contact.html" class="cta-button mt-8 inline-block py-3 px-8 text-lg">
+                        Contact Me
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="py-8">
+        <div class="container mx-auto px-6 text-center text-secondary-text">
+            <p>&copy; 2025 Hussain Fareed. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>
